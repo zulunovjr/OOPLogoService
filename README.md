@@ -34,7 +34,7 @@ The class diagram is in `docs/class_diagram.png`.
 ## Project structure
 ```
 src/   all Java source files (Main.java is the entry point)
-docs/  class diagram
+src/resources  class diagram
 ```
 
 ## How to run
