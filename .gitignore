@@ -1,0 +1,32 @@
+# Compiled output
+out/
+bin/
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Other IDEs
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/
+
+# Build tools
+.gradle/
+build/
+
+# Packaged files
+*.jar
+*.war
+*.zip
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
