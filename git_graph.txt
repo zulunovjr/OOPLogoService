@@ -1,0 +1,11 @@
+* 043d284 (HEAD -> main, origin/main, origin/HEAD) Update class diagram path in README
+* d347c8d Update group members and GitHub usernames
+* 40201b9 Update README with group members and contributions
+* 5f244c2 Fix Readme
+* 0902a04 Update Readme
+* 766cc6d Finished Project
+* 26b6fc3 Add Designer and Priceable
+*   a913057 Merge branch 'main' of https://github.com/zulunovjr/OOPLogoService
+|\  
+| * 545dd84 Initial commit
+* 6b8392e Initial commit: Logo design service

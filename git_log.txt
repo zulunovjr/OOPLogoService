@@ -1,0 +1,10 @@
+043d284 | zulunovjr | 2026-12-07 12:45:40 +0500 | Update class diagram path in README
+d347c8d | zulunovjr | 2026-12-07 12:40:57 +0500 | Update group members and GitHub usernames
+40201b9 | zulunovjr | 2026-12-07 12:38:22 +0500 | Update README with group members and contributions
+5f244c2 | zulunovjr | 2026-12-07 01:53:55 +0500 | Fix Readme
+0902a04 | zulunovjr | 2026-12-07 01:52:36 +0500 | Update Readme
+766cc6d | zulunovjr | 2026-12-07 01:47:37 +0500 | Finished Project
+26b6fc3 | Shaxri06 | 2026-12-07 01:38:04 +0500 | Add Designer and Priceable
+a913057 | Ulajon | 2026-12-07 01:32:29 +0500 | Merge branch 'main' of https://github.com/zulunovjr/OOPLogoService
+6b8392e | Ulajon | 2026-12-07 01:29:31 +0500 | Initial commit: Logo design service
+545dd84 | zulunovjr | 2026-12-07 01:20:11 +0500 | Initial commit
