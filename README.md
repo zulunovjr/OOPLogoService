@@ -54,9 +54,9 @@ src/resources  class diagram
 
 | Student ID | GitHub Username |
 |------------|-----------------|
-| 20133      | ACTUAL_USERNAME |
-| 20874      | ACTUAL_USERNAME |
-| 24769      | ACTUAL_USERNAME |
+| 20133      | Ulajon |
+| 20874      | Shaxri06 |
+| 24769      | zulunovjr |
 
 The Git commit history documents the contributions
 of each group member.
