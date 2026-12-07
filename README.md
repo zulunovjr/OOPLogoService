@@ -29,7 +29,7 @@ Each discount rule sits in its own class behind one interface. `Order` calculate
 - Polymorphism: `getDetails()`, `getPrice()` and `calculateDiscount()` are called through abstract/interface variables in `Main`.
 - Encapsulation: private fields with getters and validating setters.
 
-The class diagram is in `docs/class_diagram.png`.
+The class diagram is in `src/resources/class_diagram.png`.
 
 ## Project structure
 ```
