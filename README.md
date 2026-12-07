@@ -49,3 +49,14 @@ src/resources  class diagram
 - Logo packages include 3 revisions; each extra revision costs $15.
 - Brand guidelines cost $10 per page on top of the base price; double-sided cards cost 1.5x the base price.
 - The program uses fixed sample data and does not read user input or save orders.
+
+  ## Group Members and Git Contributions
+
+| Student ID | GitHub Username |
+|------------|-----------------|
+| 20133      | ACTUAL_USERNAME |
+| 20874      | ACTUAL_USERNAME |
+| 24769      | ACTUAL_USERNAME |
+
+The Git commit history documents the contributions
+of each group member.
